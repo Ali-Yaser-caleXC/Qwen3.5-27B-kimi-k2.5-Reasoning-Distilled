@@ -19,7 +19,8 @@ Supervised Fine-Tuning (SFT) + LoRA
  ▼
 Final Model (kimi-k2.5-Distilled,text-only)
 ```
-
+### 🔹 Supervised Fine-Tuning (SFT)
+- **Important note: Since my GitHub account is free tier, you can access the model weights here. "https://huggingface.co/Ali-Yaser/Qwen3.5-27B-kimi-k2.5-Reasoning-Distilled"
 
 
 ### 🔹 Supervised Fine-Tuning (SFT)
