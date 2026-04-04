@@ -2,8 +2,8 @@
 # 🌟 Qwen3.5-27B-kimi-k2.5-high-Reasoning-Distilled
 
 > **Build Environment Upgrades:**
-> - **Fine-tuning Framework**: **Unsloth 
-> - **Core Dependencies**: **Transformers 
+> - **Fine-tuning Framework**: **Unsloth**
+> - **Core Dependencies**: **Transformers** 
 > - It does **not disable thinking mode by default**, and allowing the agent to run continuously for **over 9 minutes without interruption**.
 
 
@@ -37,6 +37,6 @@ The dataset consists of high-quality, and large sclae 450k:
 
 ## 🌟 Core Skills & Capabilities
 1. **Modular & Structured Thinking:** Inheriting traits from high-level reasoning, the model demonstrates confident parsing of the prompt, establishing an outlined plan in its `<think>` block sequentially rather than exploratory "trial-and-error" self-doubt.
-2. **The dataset includes 450,000 examples distilled from a model with 1 trillion parameters, such as Kimi K2.5. While 60% of this dataset relates to programming languages like Python, C++, and Rust, 10% covers mathematics and 30% covers other topics. This fine-tuned model is capable of producing better code.
+2. **The dataset includes 450,000 examples** distilled from a model with 1 trillion parameters, such as Kimi K2.5. While 60% of this dataset relates to programming languages like Python, C++, and Rust, 10% covers mathematics and 30% covers other topics. This fine-tuned model is capable of producing better code.
 ## ⚠️ waring 
 - **Hallucination Risk:** While reasoning is strong, the model remains an autoregressive LLM; external facts provided during the thinking sequence may occasionally contain hallucinations if verifying real-world events.
